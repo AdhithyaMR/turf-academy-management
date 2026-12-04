@@ -1,0 +1,4 @@
+.vscode/
+backend/data/
+*.mv.db
+*.trace.db
